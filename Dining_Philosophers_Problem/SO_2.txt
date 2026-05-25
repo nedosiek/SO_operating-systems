@@ -1,0 +1,12 @@
+SO Projekt
+Projekt 2 - mniejszy, robimy samodzielnie
+do wyboru 2 tematy:
+* problem uchtujacych filozofow
+* chat (typu messenger; synchronizacja, okienko)
+można oddac szybciej - trzeba napisac maila i przyjść kiedy sa u niego projekt
+termin oddania 17.01 23:59 do wyslania na eportal, przychodzimy 19.01
+Oprogramowanie, przebadanie, opis, wnioski do badan i wnioski do celów 
+50 i 50% projekt każdy projekt
+MUSIMY PRZYJSC 19.01 
+*chat - kilka komputerow, kto co wysylal, synchronizacja żeby było to samo
+* analiza i przebadanie problemu uchtujacych filozofow - filozof albo rozmysla, albo je. okragly stol, wokół niego filozofowie. do jedzenia każdy potrzebuje 2 widelców. pomiędzy każdym filozofem jest widelec. jak 1 je (używa 2 widelców), to sąsiedzi nie mogą jesc, bo nie maja drugiego widelca. sprawdzenie czy jest wolne - niemożliwe z 0 i 1 bo może ktoś się wcisnąć. żeby nie nastapilo zakleszczenie albo zagłodzenie - sprawdzić kiedy i jak, jak z tym poradzic
